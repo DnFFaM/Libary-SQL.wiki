@@ -1,4 +1,4 @@
-## **Diagrams **##
+## **Diagrams** ##
 ***
 1. **UseCase:**
 
