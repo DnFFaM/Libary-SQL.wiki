@@ -1,0 +1,1 @@
+[Back To Wiki Main Site](https://github.com/DnFFaM/Libary-SQL/wiki)
