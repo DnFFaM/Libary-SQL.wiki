@@ -5,7 +5,7 @@
 ***
 1. ## **[SQL-Database](https://github.com/DnFFaM/Libary-SQL/wiki/SQL-Database)**
 ***
-2. ## **[Connection](https://github.com/DnFFaM/Libary-SQL/wiki/Diagrams)**
+2. ## **[Connection](https://github.com/DnFFaM/Libary-SQL/wiki/Connection-Between-VMware-And-LokalHost)**
 ***
 3. ## **[Diagrams](https://github.com/DnFFaM/Libary-SQL/wiki/Diagrams)**
 ***
