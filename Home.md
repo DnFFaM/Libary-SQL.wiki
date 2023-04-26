@@ -1,5 +1,8 @@
 # **Welcome to the Libary-SQL wiki!**
 
+
+
+***
 ## **Diagrams**
 
 1. **Use Case:**
@@ -7,3 +10,6 @@
 
 1. **ER Diagram:**
 ![Database ER diagram (Bib)](https://user-images.githubusercontent.com/111857421/234505467-6ac363ea-ae0c-4b15-aa7c-25eabc1c974e.png)
+
+
+***
