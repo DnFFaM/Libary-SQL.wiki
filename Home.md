@@ -9,5 +9,5 @@
 ***
 3. ## **[Diagrams](https://github.com/DnFFaM/Libary-SQL/wiki/Diagrams)**
 ***
-4. ## **[Console-Application](https://github.com/DnFFaM/Libary-SQL/wiki/Diagrams)**
+4. ## **[Console-Application](https://github.com/DnFFaM/Libary-SQL/wiki/Console-Application)**
 ***
