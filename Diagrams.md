@@ -1,5 +1,11 @@
 ## **Diagrams** ##
 ***
+1. Eleven kan udarbejde en USE CASE beskrivelse.
+2. Eleven kan udarbejde et E/R-diagram og redegøre herfor.
+3. Eleven kan redegøre for UML og inddrage dette i opgaven.
+4. Eleven kan udarbejdet og anvende et Class Diagram.
+5. Eleven kan give eksempler på et wireframework.
+***
 1. **UseCase:**
 
 ![Use Case Bib](https://user-images.githubusercontent.com/111857421/234524833-77102047-2d52-4c1d-ade2-9c19fd0453bd.png)
