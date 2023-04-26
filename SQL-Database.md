@@ -36,3 +36,4 @@
 7. =
 "Dokumenter din database design og SQL-kode ved at inkludere kommentarer og beskrivelser af dine tabeller, nøgler, rækker data og SQL-forespørgsler. Sørg for, at din kode er godt formateret og nem at læse."
 ![7](https://user-images.githubusercontent.com/111857421/234512941-7bca1dbd-0a89-4b77-9235-cce606e3ca66.png)
+***
